@@ -45,5 +45,7 @@ Any notifications for admin is displayed on the notification block. Admin can re
 
 # User Profile
 On clicking to a profile picture, there are two links available. 
-1. profile
-2. logout
+1. Profile
+2. Logout
+
+## Profile:
