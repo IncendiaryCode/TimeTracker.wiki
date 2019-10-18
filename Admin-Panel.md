@@ -1,13 +1,13 @@
 Admin has whole control of the project. There are three option that an admin can do.
-1. He or She can add a new employee.
-2. He or She can add a new project.
-3. He or She can assign new task for particular employee.
+1. User can add a new employee.
+2. User can add a new project.
+3. User can assign new task for particular employee.
 
 # Add an Employee
 Admin only can can add new employees.
 "+user" link is given to switch to the page were admin can add new employee.
  
-Requirements:
+## Requirements:
 . Name of the employee.
 . Email of the employee.
 . Password.
@@ -20,7 +20,7 @@ Admin can view total number of users who are working currently, at user panel.
 Only admin has the access to add new project.
 "+projects" link is given to switch to the page were admin can add new project.
 
-Requirements:
+## Requirements:
 . Name of new project.
 
 Once the name pf project is entered, on clicking to "Add Project" button, new project can be added.
@@ -30,7 +30,7 @@ Admin can view total number of projects that are running currently, at project p
 Admin can assign new task to a particular user.
 "+task" link is given to switch to the page were admin can assign task.
 
-Requirements:
+## Requirements:
 . Name of employee.
 . Description(optional).
 . Project name.
