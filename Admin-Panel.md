@@ -4,11 +4,11 @@ There are three option that an user can do.
 2. User can add a new project
 3. User can assign new task for particular employee
 
-## Add an Employee
+## Add an employee
 User only can can add new employees.
 "+user" link is given to switch to the page were user can add new employee.
  
-###Requirements:
+### Requirements:
 1. Name of the employee
 2. Email of the employee
 3. Password
@@ -27,7 +27,7 @@ Only user has the access to add new project.
 Once the name pf project is entered, on clicking to "Add Project" button, new project can be added.
 User can view total number of projects that are running currently, at project panel.
 
-## Assign a Task
+## Assign a task
 User can assign new task to a particular user.
 "+task" link is given to switch to the page were user can assign task.
 
