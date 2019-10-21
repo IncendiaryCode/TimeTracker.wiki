@@ -9,3 +9,9 @@ Welcome to the TimeTracker wiki!
 ***
 
 ## Getting Started
+### Features
+* Stores user punch in and out time.
+* Total work time.
+* Allocate new task and track the timings.
+* Analyzed view of task and project timings.
+
