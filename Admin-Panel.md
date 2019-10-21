@@ -1,11 +1,12 @@
-Admin has whole control of the project. There are three option that an admin can do.
+User has whole control of the project. 
+There are three option that an user can do.
 1. User can add a new employee
 2. User can add a new project
 3. User can assign new task for particular employee
 
 # Add an Employee
-Admin only can can add new employees.
-"+user" link is given to switch to the page were admin can add new employee.
+User only can can add new employees.
+"+user" link is given to switch to the page were user can add new employee.
  
 ## Requirements:
 1. Name of the employee
@@ -14,21 +15,21 @@ Admin only can can add new employees.
 4. Phone number
 
 Once the details were entered, on clicking to "Add user" button new employee can be added.
-Admin can view total number of users who are working currently, at user panel.
+User can view total number of users who are working currently, at user panel.
 
 # Add a new project
-Only admin has the access to add new project.
-"+projects" link is given to switch to the page were admin can add new project.
+Only user has the access to add new project.
+"+projects" link is given to switch to the page were user can add new project.
 
 ## Requirements:
 1. Name of new project
 
 Once the name pf project is entered, on clicking to "Add Project" button, new project can be added.
-Admin can view total number of projects that are running currently, at project panel.
+User can view total number of projects that are running currently, at project panel.
 
 # Assign a Task
-Admin can assign new task to a particular user.
-"+task" link is given to switch to the page were admin can assign task.
+User can assign new task to a particular user.
+"+task" link is given to switch to the page were user can assign task.
 
 ## Requirements:
 1. Name of employee
@@ -36,12 +37,12 @@ Admin can assign new task to a particular user.
 3. Project name
 
 Once all the details were entered, on clicking to "Assign Task" new task can be assigned.
-Admin can view total number of tasks that are running currently, at task panel.
+User can view total number of tasks that are running currently, at task panel.
 
 The Project chart in the admin view shows the complete status of the projects at different time intervals. 
 The Activities table in the admin view shows the complete information about all the projects with status and editing options. Admin can modify or delete the entry by clicking on the icons.
  
-Any notifications for admin is displayed on the notification block. Admin can read the notifications on clicking on "See all notifications" link.
+If there is any notifications for user, that will be displayed on the notification block. User can read the notifications on clicking on "See all notifications" link.
 
 # User Profile
 On clicking to a profile picture, there are two links available. 
@@ -49,3 +50,9 @@ On clicking to a profile picture, there are two links available.
 2. Logout
 
 ## Profile:
+User can change password picture in the profile page. On clicking to the profile picture user will be prompted into a form where profile picture can be selected. Once the the "upload" button is clicked, profile picture will be uploaded.
+
+User can change the password in profile page. In order to change password there are three fields that is, old password, new password and confirm password.
+
+## Logout
+User can logout by clicking logout button.
