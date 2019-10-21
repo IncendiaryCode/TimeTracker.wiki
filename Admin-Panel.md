@@ -1,14 +1,15 @@
+# 2 Admin Panel
 User has whole control of the project. 
 There are three option that an user can do.
 1. User can add a new employee
 2. User can add a new project
 3. User can assign new task for particular employee
 
-## Add an employee
+## 2.1 Add an employee
 User only can can add new employees.
 "+user" link is given to switch to the page were user can add new employee.
  
-### Requirements:
+### 2.1.1 Requirements:
 1. Name of the employee
 2. Email of the employee
 3. Password
@@ -17,21 +18,21 @@ User only can can add new employees.
 Once the details were entered, on clicking to "Add user" button new employee can be added.
 User can view total number of users who are working currently, at user panel.
 
-## Add a new project
+## 2.2 Add a new project
 Only user has the access to add new project.
 "+projects" link is given to switch to the page were user can add new project.
 
-### Requirements:
+### 2.2.1 Requirements:
 1. Name of new project
 
 Once the name pf project is entered, on clicking to "Add Project" button, new project can be added.
 User can view total number of projects that are running currently, at project panel.
 
-## Assign a task
+## 2.3 Assign a task
 User can assign new task to a particular user.
 "+task" link is given to switch to the page were user can assign task.
 
-### Requirements:
+### 2.3.1 Requirements:
 1. Name of employee
 2. Description(optional)
 3. Project name
@@ -44,15 +45,15 @@ The Activities table in the admin view shows the complete information about all 
  
 If there is any notifications for user, that will be displayed on the notification block. User can read the notifications on clicking on "See all notifications" link.
 
-## User Profile
+## 2.4 User Profile
 On clicking to a profile picture, there are two links available. 
 1. Profile
 2. Logout
 
-### Profile:
+### 2.4.1 Profile:
 User can change password picture in the profile page. On clicking to the profile picture user will be prompted into a form where profile picture can be selected. Once the the "upload" button is clicked, profile picture will be uploaded.
 
 User can change the password in profile page. In order to change password there are three fields that is, old password, new password and confirm password.
 
-### Logout
+### 2.4.2 Logout
 User can logout by clicking logout button.
