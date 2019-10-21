@@ -1,11 +1,13 @@
 # 2 Admin Panel
+
+
 User has whole control of the project. 
 There are three option that an user can do.
 1. User can add a new employee
 2. User can add a new project
 3. User can assign new task for particular employee
 
-## 2.1 Add an employee
+## 2.1 Adding employee
 User only can can add new employees.
 "+user" link is given to switch to the page were user can add new employee.
  
@@ -18,7 +20,7 @@ User only can can add new employees.
 Once the details were entered, on clicking to "Add user" button new employee can be added.
 User can view total number of users who are working currently, at user panel.
 
-## 2.2 Add a new project
+## 2.2 Adding project
 Only user has the access to add new project.
 "+projects" link is given to switch to the page were user can add new project.
 
@@ -28,7 +30,7 @@ Only user has the access to add new project.
 Once the name pf project is entered, on clicking to "Add Project" button, new project can be added.
 User can view total number of projects that are running currently, at project panel.
 
-## 2.3 Assign a task
+## 2.3 Assigning task
 User can assign new task to a particular user.
 "+task" link is given to switch to the page were user can assign task.
 
