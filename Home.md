@@ -84,3 +84,6 @@ completion: Closure to handle the response <br>
 * Day view describes total work timings in a horizontal line graph. Here, x-axis will be time i.e. from 8AM to 8PM. UIBezierPath and CAShapeLayer are used to draw a graphs based on the each day work and task timings fetched from coredata.
 * Week view represents total worktime of each day in a week. The vertical bars are drawn with respect to the total timings. Here, y-axis represents total work time in hours.
 * Month view represents month wise total work timings.
+
+## 3. User Interfaces
+### 3.1 Screenshots
