@@ -32,11 +32,10 @@ User will find tasks that assigned by the admin or user can also create new task
 
 
 #### 2.1.3 Add New Task
-User can able to add new task by clicking task button in the activity page. In this page he should fill task name, its descriptions and also he should pick the project. By adding these information user can either start the task or save the task. If user starts the task then the timer will start from 0 with respect to the task and starting time will be stored in the database. If the user clicks to save task, then the task will be store in the database and in future he can able start it in the activity page.
+User can able to add new task by clicking task button in the activity page. In this page he should fill task name, its descriptions and also he should pick the project. By adding these information user can either start the task or save the task. If user starts the task then the timer will start from 0 with respect to the task and starting time will be stored in the database. If the user clicks to save task, then the task will be store in the database and in future he can able start it in the activity page. By clicking task cells user can also edit task details.
 
-#### 2.1.4 Edit Task
-
-#### 2.1.5 User Activities
+#### 2.1.4 User Activities
+User activities page contains three views to display in day, week and month wise data based on the user work and task timings. This representation based on the graphical view by applying analytics to the user work and task timings.
 
 ### 2.2 Design and Implementation
 #### 2.2.1 Coredata design
