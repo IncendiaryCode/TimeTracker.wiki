@@ -59,3 +59,14 @@ User can change the password in profile page. In order to change password there 
 
 ### 2.4.2 Logout
 User can logout by clicking logout button.
+
+
+## 5.5 Design and Implementation
+### 2.5.1 Core data design
+**Entities**
+
+time_details(id, ref_id, type, project_id, task_name, description, t_date, start_time, end_time, created_on, modified_on)
+project_assignee(id, project_id, user_id, created_on, modified_on)
+project(id, name, meta_data, created_on, modified_on)
+login(,id ,email, password, reset_token, type, ref_id, created_on, modified_on, logout_time)
+user(id, name, email, phone, type, created_on, modified_on, profile)
