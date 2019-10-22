@@ -71,3 +71,8 @@ User can logout by clicking logout button.
 4. login(id, email, password, reset_token, type, ref_id, created_on, modified_on, logout_time)
 5. user(id, name, email, phone, type, created_on, modified_on, profile)
 
+time_details table is used to store all details of the task. Whenever user logs in or restarts the task new entry will be created with the task details.
+project_assignee table is used store the details of all the tasks that are assigned by the admin.
+project table contains details about the projects that is created by the admin. 
+login table has all the details of each login entry. Whenever user logs in, for each login new entry will be created with the times details.
+user table contains all information about the users who are added by the admin. Whenever admin adds new user, all the information about that user should be entered.
