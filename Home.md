@@ -53,7 +53,7 @@ Entity data handled by 4 different classes: <br>
 4. TaskDBController for BreakInformation<br>
 
 #### 2.2.2 Login 
-User login authentication performed using RequestController class by calling static function<br>
+* User login authentication performed using RequestController class by calling static function<br>
 `requestLogin(params: Dictionary<String, String>, url: String, completion: @escaping (_ success: Dictionary<String, Any>) -> Void)` <br>
 params: Key-Value pair containing username and password <br>
 url: API url<br>
