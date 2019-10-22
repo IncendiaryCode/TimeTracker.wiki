@@ -16,9 +16,7 @@ Welcome to the TimeTracker wiki!
 * Analyzed view of task and project timings.
 * User login authentication.
 ### 1.2 Product Scope
-
-### 1.3 References
-
+Application can be used in various companies where user works under some projects.
 
 ## 2. Descriptions
 ### 2.1 Product Functions
