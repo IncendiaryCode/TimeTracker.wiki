@@ -42,3 +42,37 @@ User will find tasks that assigned by the admin or user can also create new task
 #### 2.2.3 Add New Task
 User can able to add new task by clicking task button in the activity page. In this page he should fill task name, its descriptions and also he should pick the project. By adding these information user can either start the task or save the task. If user starts the task then the timer will start from 0 with respect to the task and starting time will be stored in the database. If the user clicks to save task, then the task will be store in the database and in future he can able start it in the activity page.
 
+#### 2.2.4 Edit Task
+Description
+
+#### 2.2.5 User Activities
+Description
+
+### 2.3 Design and Implementation
+#### 2.3.1 Coredata design
+**Entities**<br>
+1. Projects(Project Id, Project Name, Project Icon Url, Total Time)
+2. PunchInOutTime(PunchId, Date, PunchIn Time, PunchOut Time, Total Time, Is User In Break, Work Start Time)
+3. Tasks(Task Id, Project Id, Task Name, Task Description, Start Time, End Time, Start Date, End Date, Total Time, Is Work In Progress, Work Start Time)
+4. BreakInformation(Break Id, Task Id, Date, Start Time, End Time)
+
+<br>
+Project table updated from admin panel and remaining 3 tables updated in client application.
+Entity data handled by 4 different classes:
+1. ProjectDBController for Projects<br>
+2. UserTimesDBController for PunchInOutTime<br>
+3. TasksDBController for Task<br>
+4. TaskDBController for BreakInformation<br>
+
+#### 2.3.2 Login 
+User login authentication performed using RequestController class by calling static function<br>
+`requestLogin(params: Dictionary<String, String>, url: String, completion: @escaping (_ success: Dictionary<String, Any>) -> Void)` <br>
+params: Key-Value pair containing username and password <br>
+url: API url<br>
+completion: Closure to handle the response <br>
+#### 2.3.3 Activities
+* Create object of class ProjectDBController, UserTimesDBController, TasksDBController and TaskDBController to handle the coredata.
+* Check present date exists in the PunchInOutTime entity. If exists, update work and task timing by calling `userTimesDBController.updateUserWorkTime()` and `taskDBController.updateUserTaskTime()`. If the logged in date doesn't exists in the coredata create new date by calling `userTimesDBController.createNewDate()`
+* Create Array of Dictionary object to store all the current task information. In viewDidLoad call `arrayDictTaskDetails = taskDBController.getRunningTaskDetails` this will return array of dictionary object. Based on the arrayDictTaskDetails update the tableview.
+#### 2.3.4 Adding Task
+#### 2.3.5 My Activities
