@@ -50,7 +50,8 @@ User can able to add new task by clicking task button in the activity page. In t
 3. Tasks(Task Id, Project Id, Task Name, Task Description, Start Time, End Time, Start Date, End Date, Total Time, Is Work In Progress, Work Start Time)
 4. BreakInformation(Break Id, Task Id, Date, Start Time, End Time)
 
-<br>
+All timings are stored in seconds for example, 12:00:00 AM as 0, 12:01:00 AM as 60, 08:00:00 AM as 28800, etc. Integer storage makes easy to calculate work and task timing with respect to the date.
+
 Project table updated from admin panel and remaining 3 tables updated in client application.
 Entity data handled by 4 different classes: <br>
 1. ProjectDBController for Projects<br>
@@ -66,13 +67,17 @@ url: API url<br>
 completion: Closure to handle the response <br>
 #### 2.2.3 Activities
 * Create object of class ProjectDBController, UserTimesDBController, TasksDBController and TaskDBController in ActivityViewController to handle the coredata.
-* Check present date exists in the PunchInOutTime entity. If exists, update work and task timing by calling `userTimesDBController.updateUserWorkTime()` and `taskDBController.updateUserTaskTime()`. If the logged in date doesn't exists in the coredata create new date by calling `userTimesDBController.createNewDate()`
+* Check present date exists in the PunchInOutTime entity. If exists, update work and task timing by calling `userTimesDBController.updateUserWorkTime()` and `taskDBController.updateUserTaskTime()`. This will update task and work time by differentiating current time and previously application opened time. Example,<br> `Total working time = current time - previously stored time`<br> Suppose, previously stored time = 10:00:00 AM i.e 36000 and current time = 09:00:00 AM i.e. 32400<br> then, total working time = 36000 i.e. 01:00:00 hour.<br>
+ If the logged in date doesn't exists in the coredata create new date by calling `userTimesDBController.createNewDate()`
 * Create Array of Dictionary object to store all the running task information. In viewDidLoad call `arrayDictTaskDetails = taskDBController.getRunningTaskDetails` this will return array of dictionary object. Based on the arrayDictTaskDetails update the tableview.
 * When application moves to background or foreground call `userTimesDBController.updateUserWorkTime()` and `taskDBController.updateUserTaskTime()` to update task and work timings.
 * Button state is used to stop and start work timings. When user stops the work time, update coredata using `userTimesDBController.userStartsBreak()` and while play call `userTimesDBController.userFinishedBreak()`
 * Button logout will clears all the coredata information by calling `deleteAllData` w.r.t 4 coredata objects.
 
 #### 2.2.4 Adding Task
-TaskViewController handles adding new task. Update Tasks entity when user creates new task by calling `taskDBController.addNewTask(projectId: projId, taskName: txtTaskName.text!, taskDesc: txtTaskDescr.text)`
+* TaskViewController handles adding new task. Update Tasks entity when user creates new task by calling `taskDBController.addNewTask(projectId: projId, taskName: txtTaskName.text!, taskDesc: txtTaskDescr.text)`.
+* To start any task call `taskDBController.startTask(taskId: taskId!)` with respect to the task id.
+* User can also edit the task fields in edit mode. To update after editing call `taskDBController.updateTaskNameDescriptionAndProject(taskId: taskId!, strTaskName: txtTaskName.text!, strDescr: txtVTaskDescr.text, projectId: projId)`
 
 #### 2.2.5 My Activities
+* 
