@@ -1,7 +1,4 @@
-There are three option that an user can do.
-* User can add a new employee
-* User can add a new project
-* User can assign new task for particular employee
+Admin panel for tracking and managing employee, project and task.
 
 # 1. Analytics
 - User can view total number of users and their activities.
