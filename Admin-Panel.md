@@ -7,6 +7,27 @@ There are three option that an user can do.
 - User can view total number of users and their activities.
 - User can view total number of projects and their progress.
 
+### 1.1 Employee Module   
+
+TODO...
+- Delete a user (Tasks are unassigned)
+- Remove a user from project
+- Disable a user
+
+### 1.2 Tracking user (Specific page for this)
+
+TODO...
+- User snapshot (Total Projects, Active Task, User Efficiency)
+- Chart for user activities (tasks vs time)
+- List of Tasks (Completed, Project Filters) 
+
+### 1.3 Tracking Projects (Specific page for this)
+
+TODO...
+- See project snapshot (total users count, total tasks, total time spent, percentage of completion)
+- Chart for project activities (tasks vs time)
+- List of tasks (Completed, Assignee, Sort filters)
+
 ## 2. Adding employee
 Only admin can add a new employee.
 
@@ -49,8 +70,9 @@ User can change the password in profile page. In order to change password there 
 ### 5.2 Logout
 User can logout by clicking logout button.
 
-### 6 Email templates:
+## 6 Email templates:
 - Reset password on first login.
+- Alert employee after assigning task.
 
 ## 7 Design and Implementation
 ### 7.1 Core data design
@@ -58,7 +80,7 @@ User can logout by clicking logout button.
 
 #### Task Details (Table Name: time_details)
 * id - Integer (Auto Increment)
-* ref_id - 
+* ref_id - Integer (refers to )
 * type - 
 * project_id - 
 * task_name - 
@@ -69,28 +91,40 @@ User can logout by clicking logout button.
 * created_on - 
 * modified_on - 
 
-#### Assigning Projects (Table name: project_assignee)
-
+#### Projects Assigning (Table name: project_assignee)
 * id - 
 * project_id - 
 * user_id - 
 * created_on - 
 * modified_on - 
 
+#### Project Details(Table name: project)
+* id - 
+* email - 
+* password - 
+* reset_token - 
+* type - 
+* created_on - 
+* modified_on - 
+* logout_time - 
 
+#### Login Details (Table name: login)
+* id - 
+* email - 
+* password - 
+* reset_token - 
+* type - 
+* ref_id - 
+* created_on - 
+* modified_on - 
+* logout_time - 
 
-
-
-
-
-
-2. project_assignee(id, project_id, user_id, created_on, modified_on)
-3. project(id, name, meta_data, created_on, modified_on)
-4. login(id, email, password, reset_token, type, ref_id, created_on, modified_on, logout_time)
-5. user(id, name, email, phone, type, created_on, modified_on, profile)
-
-"time_details" table is used to store all details of the task. Whenever user logs in or restarts the task new entry will be created with the task details. 
-"project_assignee" table is used store the details of all the tasks that are assigned by the admin. 
-"project" table contains details about the projects that is created by the admin. 
-"login" table has all the details of each login entry. Whenever user logs in, for each login new entry will be created with the times details. 
-"user" table contains all information about the users who are added by the admin. Whenever admin adds new user, all the information about that user should be entered. 
+#### User Details (Table name: user)
+* id - 
+* name - 
+* email - 
+* phone - 
+* type - 
+* created_on - 
+* modified_on - 
+* profile - 
