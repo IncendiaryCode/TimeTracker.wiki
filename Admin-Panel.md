@@ -1,75 +1,85 @@
 Admin panel for tracking and managing employee, project and task.
 
 # 1. Analytics
-- User can view total number of users and their activities.
-- User can view total number of projects and their progress.
+- Admin can view total number of users and their activities.
+- Admin can view total number of projects and their progress.
 
 ### 1.1 User
+- User snapshot (Total Projects, Active Task, User Efficiency)
+- Chart for user activities (tasks vs time)
+- List of users (Completed, Project Filters)
 
-TODO...
-- Delete a user
-- Remove a user from project
-- Disable a user
+### 1.2 Task
+- Task snapshot (TODO...)
+- Chart for task
+- List of Tasks
 
-### 1.2 Tracking user
-
-TODO...
-- User snapshot
-- Chart for user
-- List of Tasks 
-
-### 1.3 Tracking Projects
-
-TODO...
-- See project snapshot (total users count, total tasks, total time spent, percentage of completion)
+### 1.3 Project
+- Project snapshot (total users count, total tasks, total time spent, percentage of completion)
 - Chart for project activities
-- List of tasks
+- List of projects
 
-# 2. Adding employee
-Only admin can add a new employee.
+# 2. User Module
+Only admin can add a new user.
 
-### 2.1 Required inputs:
-* Name of the employee
-* Email of the employee 
-* Password
+### 2.1 Adding a user (required inputs):
+* First name
+* Last name
+* Email address
 * Phone number (Optional)
+* Password
 
 User will be notified by email after successful addition to Database.
 
-# 3. Adding project
-Only user has the access to add new project.
+### 2.2 Actions
+- Delete a user. (Tasks are unassigned)
+- Remove a user from project.
+- Disable a user.
 
-### 3.1 Required inputs:
-* Name of new project
+# 3. Project Module
+Only admin has the access to add new project.
+
+### 3.1 Adding a project (required inputs):
+* Name of the project
 * Logo of the project
 * Color of the project
+* Start date
+* End date
 
-# 4. Add and Assign a task
-User can assign new task to a particular user.
+# 4. Task Module
+Admin can assign new task to a particular user.
 
-### 4.1 Required inputs:
-- Name of employee
-- Description(optional)
-- Project name
+### 4.1 Adding a task (required inputs):
+* Name of the task.
+* Description (optional)
+* Project name
+* Assign to a user
 
-The Project chart in the admin view shows the complete status of the projects at different time intervals. 
-The Activities table in the admin view shows the complete information about all the projects with status and editing options. Admin can modify or delete the entry by clicking on the icons.
- 
+### 4.2 Actions (Specific page):
+Admin can see the complete status of the task at different time intervals.
 
-# 5 User Profile
-On clicking to a profile picture, there are two links available. 
+# 5 Admin Profile
 
-### 5.1 Profile:
-User can change password picture in the profile page. On clicking to the profile picture user will be prompted into a form where profile picture can be selected. Once the the "upload" button is clicked, profile picture will be uploaded.
+### 5.1 Profile Details:
+Admin can change profile picture and his details in this section.
+- Upload profile picture (Dependency: TODO...)
 
-User can change the password in profile page. In order to change password there are three fields that is, old password, new password and confirm password.
+### 5.1 Change Password:
+Admin can change the password from this section.
+**Required fields:**
+* old password
+* new password
+* confirm password
 
 ### 5.2 Logout
-User can logout by clicking logout button.
+Admin can logout from system by clicking on logout.
 
 # 6 Email templates:
-- Reset password on first login.
-- Alert employee after assigning task.
+- New user created.
+- Password reset
+- New task assigned (to the user).
+- User blocked (User disabled case)
+- 
 
 # 7 Design and Implementation
 ### 7.1 Core data design
@@ -125,6 +135,3 @@ User can logout by clicking logout button.
 
 # 8 Dataflow
 ![Admin dataflow](https://github.com/IncendiaryCode/TimeTracker/blob/master/dataflow.jpeg)
-
-
-
