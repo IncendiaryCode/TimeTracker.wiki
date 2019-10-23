@@ -6,7 +6,6 @@ There are three option that an user can do.
 ## 1. Analytics
 - User can view total number of users and their activities.
 - User can view total number of projects and their progress.
-//This is my changes
 
 ## 2. Adding employee
 Only admin can add a new employee.
