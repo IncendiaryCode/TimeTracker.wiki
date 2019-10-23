@@ -67,7 +67,19 @@ User can logout by clicking logout button.
 ### 2.5.1 Core data design
 **Entities**
 
-1. time_details(id, ref_id, type, project_id, task_name, description, t_date, start_time, end_time, created_on, modified_on)
+#### Task Details (Table Name: time_details)
+* id - Integer (Auto Increment)
+* ref_id - 
+* type - 
+* project_id - 
+* task_name - 
+* description - 
+* t_date - 
+* start_time - 
+* end_time - 
+* created_on - 
+* modified_on
+
 2. project_assignee(id, project_id, user_id, created_on, modified_on)
 3. project(id, name, meta_data, created_on, modified_on)
 4. login(id, email, password, reset_token, type, ref_id, created_on, modified_on, logout_time)
