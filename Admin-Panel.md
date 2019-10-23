@@ -3,7 +3,7 @@ There are three option that an user can do.
 * User can add a new project
 * User can assign new task for particular employee
 
-## 1. Analytics
+# 1. Analytics
 - User can view total number of users and their activities.
 - User can view total number of projects and their progress.
 
@@ -28,7 +28,7 @@ TODO...
 - Chart for project activities
 - List of tasks
 
-## 2. Adding employee
+# 2. Adding employee
 Only admin can add a new employee.
 
 ### 2.1 Required inputs:
@@ -39,7 +39,7 @@ Only admin can add a new employee.
 
 User will be notified by email after successful addition to Database.
 
-## 3. Adding project
+# 3. Adding project
 Only user has the access to add new project.
 
 ### 3.1 Required inputs:
@@ -47,7 +47,7 @@ Only user has the access to add new project.
 * Logo of the project
 * Color of the project
 
-## 4. Add and Assign a task
+# 4. Add and Assign a task
 User can assign new task to a particular user.
 
 ### 4.1 Required inputs:
@@ -59,7 +59,7 @@ The Project chart in the admin view shows the complete status of the projects at
 The Activities table in the admin view shows the complete information about all the projects with status and editing options. Admin can modify or delete the entry by clicking on the icons.
  
 
-## 5 User Profile
+# 5 User Profile
 On clicking to a profile picture, there are two links available. 
 
 ### 5.1 Profile:
@@ -70,11 +70,11 @@ User can change the password in profile page. In order to change password there 
 ### 5.2 Logout
 User can logout by clicking logout button.
 
-## 6 Email templates:
+# 6 Email templates:
 - Reset password on first login.
 - Alert employee after assigning task.
 
-## 7 Design and Implementation
+# 7 Design and Implementation
 ### 7.1 Core data design
 **Entities**
 
@@ -126,7 +126,7 @@ User can logout by clicking logout button.
 * modified_on - Datetime
 * profile - varchar
 
-## 8 Dataflow
+# 8 Dataflow
 ![Admin dataflow](https://github.com/IncendiaryCode/TimeTracker/blob/master/dataflow.jpeg)
 
 
