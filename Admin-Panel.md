@@ -10,23 +10,23 @@ There are three option that an user can do.
 ### 1.1 Employee Module   
 
 TODO...
-- Delete a user (Tasks are unassigned)
+- Delete a user
 - Remove a user from project
 - Disable a user
 
-### 1.2 Tracking user (Specific page for this)
+### 1.2 Tracking user
 
 TODO...
-- User snapshot (Total Projects, Active Task, User Efficiency)
-- Chart for user activities (tasks vs time)
-- List of Tasks (Completed, Project Filters) 
+- User snapshot
+- Chart for user
+- List of Tasks 
 
-### 1.3 Tracking Projects (Specific page for this)
+### 1.3 Tracking Projects
 
 TODO...
 - See project snapshot (total users count, total tasks, total time spent, percentage of completion)
-- Chart for project activities (tasks vs time)
-- List of tasks (Completed, Assignee, Sort filters)
+- Chart for project activities
+- List of tasks
 
 ## 2. Adding employee
 Only admin can add a new employee.
