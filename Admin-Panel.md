@@ -4,7 +4,7 @@ Admin panel for tracking and managing employee, project and task.
 - User can view total number of users and their activities.
 - User can view total number of projects and their progress.
 
-### 1.1 Employee Module   
+### 1.1 User
 
 TODO...
 - Delete a user
