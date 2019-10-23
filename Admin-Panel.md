@@ -113,7 +113,7 @@ User can logout by clicking logout button.
 * reset_token - Varchar
 * type - Enum('user', 'admin')
 * ref_id - Integer
-* [[ref_id|Admin-Panel]]
+* [[ref_id|Admin]]
 * created_on - Datetime
 * modified_on - Datetime
 * logout_time - Time
