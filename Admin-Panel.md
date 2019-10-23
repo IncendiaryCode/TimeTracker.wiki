@@ -81,7 +81,6 @@ User can logout by clicking logout button.
 #### Task Details (Table Name: time_details)
 * id - Integer (Auto Increment)
 * ref_id - Integer (refers to )
-* [ref_id](https://github.com/IncendiaryCode/TimeTracker/wiki/Admin-Panel)
 * type - Enum('login', 'task')
 * project_id - Integer (refers to)
 * task_name - Varchar
@@ -113,7 +112,6 @@ User can logout by clicking logout button.
 * reset_token - Varchar
 * type - Enum('user', 'admin')
 * ref_id - Integer
-* [[ref_id|Admin]]
 * created_on - Datetime
 * modified_on - Datetime
 * logout_time - Time
@@ -129,6 +127,6 @@ User can logout by clicking logout button.
 * profile - varchar
 
 ## 8 Dataflow
-
+![admin dataflow](file:///C:/Users/Vinaya%20Shankara/Pictures/dataflow%20admin.jpeg)
 
 
