@@ -1,43 +1,44 @@
-# 2 Admin Panel
-
+# Admin Panel
 
 User has whole control of the project. 
 There are three option that an user can do.
-1. User can add a new employee
-2. User can add a new project
-3. User can assign new task for particular employee
+* User can add a new employee
+* User can add a new project
+* User can assign new task for particular employee
 
-## 2.1 Adding employee
-User only can can add new employees.
-"+user" link is given to switch to the page were user can add new employee.
- 
-### 2.1.1 Requirements:
-1. Name of the employee
-2. Email of the employee
-3. Password
-4. Phone number
+## 1. Analytics
+- User can view total number of users and their activities.
+- User can view total number of projects and their progress.
 
-Once the details were entered, on clicking to "Add user" button new employee can be added.
-User can view total number of users who are working currently, at user panel.
+## 2. Adding employee
+Only admin can add a new employee.
 
-## 2.2 Adding project
+### 2.1 Required inputs:
+* Name of the employee
+* Email of the employee 
+* Password
+* Phone number (Optional)
+
+User will be notified by email after successful addition to Database.
+
+## 3. Adding project
 Only user has the access to add new project.
 "+projects" link is given to switch to the page were user can add new project.
 
-### 2.2.1 Requirements:
+### 3.1 Requirements:
 1. Name of new project
 
 Once the name pf project is entered, on clicking to "Add Project" button, new project can be added.
 User can view total number of projects that are running currently, at project panel.
 
-## 2.3 Assigning task
+## 4. Assigning task
 User can assign new task to a particular user.
 "+task" link is given to switch to the page were user can assign task.
 
-### 2.3.1 Requirements:
-1. Name of employee
-2. Description(optional)
-3. Project name
+### 4.1 Requirements:
+-  Name of employee
+- Description(optional)
+- Project name
 
 Once all the details were entered, on clicking to "Assign Task" new task can be assigned.
 User can view total number of tasks that are running currently, at task panel.
@@ -60,6 +61,9 @@ User can change the password in profile page. In order to change password there 
 ### 2.4.2 Logout
 User can logout by clicking logout button.
 
+### 5. Email templates:
+- Reset password on first login.
+- 
 
 ## 2.5 Design and Implementation
 ### 2.5.1 Core data design
