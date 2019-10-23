@@ -8,7 +8,7 @@ Welcome to the TimeTracker wiki!
 
 ***
 
-## 1. Introduction
+# 1. Introduction
 ### 1.1 Features
 * Stores user punch in and out time.
 * Total work time.
@@ -18,10 +18,15 @@ Welcome to the TimeTracker wiki!
 ### 1.2 Product Scope
 Application can be used in various companies where user works under some projects.
 
-## 2. Descriptions
-### 2.1 Product Functions
-#### 2.1.1 Login Authentication
-Login authentication performed using Rest API. Only the authorized users can login to the application and at the same time wifi authentication performed to check whether user is in the working location or not (Wifi MAC address should match with office Wifi MAC address, then the user can successfully login to the application).
+# 2. Descriptions
+### 2.1.1 Login Authentication
+**Required inputs:**
+* Email address
+* Password
+
+Login authentication performed using Rest API.
+
+**Future scope:** Initialize punch-in/out based on user presence on a WiFi zone (working location). Wifi MAC address should match with office Wifi MAC address (Set by admin).
 
 
 #### 2.1.2 Activity Track
