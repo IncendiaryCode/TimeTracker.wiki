@@ -81,50 +81,49 @@ User can logout by clicking logout button.
 #### Task Details (Table Name: time_details)
 * id - Integer (Auto Increment)
 * ref_id - Integer (refers to )
-* type - 
-* project_id - 
-* task_name - 
-* description - 
-* t_date - 
-* start_time - 
-* end_time - 
-* created_on - 
-* modified_on - 
+* type - Enum('login', 'task')
+* project_id - Integer (refers to)
+* task_name - Varchar
+* description - Varchar
+* t_date - Date
+* start_time - Time
+* end_time - Time
+* created_on - Datetime
+* modified_on - Datetime 
 
 #### Projects Assigning (Table name: project_assignee)
-* id - 
-* project_id - 
-* user_id - 
-* created_on - 
-* modified_on - 
+* id - Integer (Auto Increment)
+* project_id - Integer(refers to )
+* user_id - Integer (refers to )
+* created_on - Datetime 
+* modified_on - Datetime
 
 #### Project Details(Table name: project)
-* id - 
-* email - 
-* password - 
-* reset_token - 
-* type - 
-* created_on - 
-* modified_on - 
-* logout_time - 
+* id - Integer (Auto Increment)
+* name - Varchar
+* meta_data - Varchar
+* created_on - Datetime
+* modified_on - Datetime
 
 #### Login Details (Table name: login)
-* id - 
-* email - 
-* password - 
-* reset_token - 
-* type - 
-* ref_id - 
-* created_on - 
-* modified_on - 
-* logout_time - 
+* id - Integer (Auto Increment)
+* email - Varchar
+* password - Varchar
+* reset_token - Varchar
+* type - Enum('user', 'admin')
+* ref_id - Integer
+* created_on - Datetime
+* modified_on - Datetime
+* logout_time - Time
 
 #### User Details (Table name: user)
-* id - 
-* name - 
-* email - 
-* phone - 
-* type - 
-* created_on - 
-* modified_on - 
-* profile - 
+* id - Integer (Auto Increment)
+* name - Varchar
+* email - Varchar
+* phone - Bigint
+* type - Enum('user', 'admin')
+* created_on - Datetime
+* modified_on - Datetime
+* profile - varchar
+
+
