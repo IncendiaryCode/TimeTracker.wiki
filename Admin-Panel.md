@@ -58,7 +58,7 @@ Admin can assign new task to a particular user.
 ### 4.2 Actions (Specific page):
 Admin can see the complete status of the task at different time intervals.
 
-# 5 Admin Profile
+# 5. Admin Profile
 
 ### 5.1 Profile Details:
 Admin can change profile picture and his details in this section.
@@ -74,14 +74,14 @@ Admin can change the password from this section.
 ### 5.2 Logout
 Admin can logout from system by clicking on logout.
 
-# 6 Email templates:
+# 6. Email templates:
 - New user created.
 - Password reset
 - New task assigned (to the user).
 - User blocked (User disabled case)
 - 
 
-# 7 Design and Implementation
+# 7. Design and Implementation
 ### 7.1 Core data design
 **Entities**
 
@@ -133,5 +133,5 @@ Admin can logout from system by clicking on logout.
 * modified_on - Datetime
 * profile - varchar
 
-# 8 Dataflow
+# 8. Dataflow
 ![Admin dataflow](https://github.com/IncendiaryCode/TimeTracker/blob/master/dataflow.jpeg)
