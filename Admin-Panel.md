@@ -29,7 +29,7 @@ Only user has the access to add new project.
 Once the name pf project is entered, on clicking to "Add Project" button, new project can be added.
 User can view total number of projects that are running currently, at project panel.
 
-## 4. Assigning task
+## 4. Add and Assign a task
 User can assign new task to a particular user.
 "+task" link is given to switch to the page were user can assign task.
 
