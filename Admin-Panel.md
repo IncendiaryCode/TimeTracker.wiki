@@ -1,4 +1,4 @@
-Admin panel for tracking and managing employee, project and task.
+Admin panel for tracking and managing user, project and task.
 
 # 1. Analytics
 - Admin can view total number of users and their activities.
