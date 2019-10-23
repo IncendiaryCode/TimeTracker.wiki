@@ -1,5 +1,3 @@
-# Admin Panel
-
 User has whole control of the project. 
 There are three option that an user can do.
 * User can add a new employee
