@@ -69,6 +69,21 @@ User can logout by clicking logout button.
 * created_on - 
 * modified_on - 
 
+#### Assigning Projects (Table name: project_assignee)
+
+* id - 
+* project_id - 
+* user_id - 
+* created_on - 
+* modified_on - 
+
+
+
+
+
+
+
+
 2. project_assignee(id, project_id, user_id, created_on, modified_on)
 3. project(id, name, meta_data, created_on, modified_on)
 4. login(id, email, password, reset_token, type, ref_id, created_on, modified_on, logout_time)
