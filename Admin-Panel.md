@@ -1,4 +1,4 @@
-Admin panel for tracking and managing user, project and task.
+# Admin panel for tracking and managing user, project and task.
 
 # 1. Analytics
 - Admin can view total number of users and their activities.
@@ -87,9 +87,9 @@ Admin can logout from system by clicking on logout.
 
 #### Task Details (Table Name: time_details)
 * id - Integer (Auto Increment)
-* ref_id - Integer (refers to )
+* ref_id - Integer (refers to users->id)
 * type - Enum('login', 'task')
-* project_id - Integer (refers to)
+* project_id - Integer (refers to project->id)
 * task_name - Varchar
 * description - Varchar
 * t_date - Date
@@ -100,8 +100,8 @@ Admin can logout from system by clicking on logout.
 
 #### Projects Assigning (Table name: project_assignee)
 * id - Integer (Auto Increment)
-* project_id - Integer(refers to )
-* user_id - Integer (refers to )
+* project_id - Integer(refers to project->id)
+* user_id - Integer (refers to users->id)
 * created_on - Datetime 
 * modified_on - Datetime
 
