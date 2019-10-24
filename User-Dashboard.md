@@ -80,7 +80,7 @@ Login authentication performed using Rest API.
 
 
 # 3. Design and Implementation
-## 3.1 Core data design
+## 3.1 Core Data Design
 **Entities**
 
 **1. Projects (Table Name: projects)**
@@ -135,10 +135,10 @@ Entity data handled by 4 different classes:
 
 These 4 classes provides functionality to store, retrieve, update and delete the database.
 
-## 3.2 Dataflow diagram
+## 3.2 Dataflow Diagram
 ![](https://github.com/IncendiaryCode/TimeTracker/blob/master/dataflow%20UI.jpeg)
 
-## 3.3 Sequence diagram
+## 3.3 Sequence Diagram
 ![](https://github.com/IncendiaryCode/TimeTracker/blob/master/sequence%20UI.jpeg)
 
 # User Interface
