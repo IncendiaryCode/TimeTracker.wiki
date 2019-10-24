@@ -136,3 +136,4 @@ Entity data handled by 4 different classes:
 These 4 classes provides functionality to store, retrieve, update and delete the database.
 
 # User Interface
+![](https://github.com/IncendiaryCode/TimeTracker/blob/dev_ios/Attendance%20Manager/Assets.xcassets/Untitled.jpg)
