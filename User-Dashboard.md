@@ -6,7 +6,7 @@
 * Analyzed view of task and project timings.
 * User login authentication.
 ### 1.2 Product Scope
-Application can be used in various companies where user works under some projects.
+Application can be used in various companies where user works under projects.
 
 # 2. Descriptions
 ### 2.1 Login Authentication
