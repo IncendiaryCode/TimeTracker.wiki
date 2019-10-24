@@ -137,4 +137,4 @@ Admin can logout from system by clicking on logout.
 ![Admin dataflow](https://github.com/IncendiaryCode/TimeTracker/blob/master/dataflow.jpeg)
 
 # 9. Sequence diagram
-![Admin dataflow](https://github.com/IncendiaryCode/TimeTracker/blob/master/sequence admin.jpeg)
+![Admin dataflow](https://github.com/IncendiaryCode/TimeTracker/blob/master/sequence_admin.jpeg)
