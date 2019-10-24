@@ -135,6 +135,12 @@ Entity data handled by 4 different classes:
 
 These 4 classes provides functionality to store, retrieve, update and delete the database.
 
+## 3.2 Dataflow diagram
+![](https://github.com/IncendiaryCode/TimeTracker/blob/master/dataflow%20UI.jpeg)
+
+## 3.3 Sequence diagram
+![](https://github.com/IncendiaryCode/TimeTracker/blob/master/sequence%20UI.jpeg)
+
 # User Interface
 ![](https://github.com/IncendiaryCode/TimeTracker/blob/dev_ios/Attendance%20Manager/Assets.xcassets/Untitled.jpg)
 
