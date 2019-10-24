@@ -1,15 +1,15 @@
 # 1. Introduction
-### 1.1 Features
+## 1.1 Features
 * Stores user punch in and out time.
 * Total work time.
 * Allocate new task and track the timings.
 * Analyzed view of task and project timings.
 * User login authentication.
-### 1.2 Product Scope
+## 1.2 Product Scope
 Application can be used in various companies where user works under some projects.
 
 # 2. Descriptions
-### 2.1 Login Authentication
+## 2.1 Login Authentication
 **Required inputs:**
 * Email address
 * Password
@@ -19,7 +19,7 @@ Login authentication performed using Rest API.
 **Future scope:** Initialize punch-in/out based on user presence on a WiFi zone (working location). Wifi MAC address should match with office Wifi MAC address (Set by admin).
 
 
-### 2.2 Activity Track
+## 2.2 Activity Track
 **Two conditions in initial load:**
 
 **1. Opening first time on that date:**
@@ -43,7 +43,7 @@ Login authentication performed using Rest API.
 * Transition between application pages
 *  Application terminated
 
-### 2.3 Add New Task
+## 2.3 Add New Task
 **Required inputs:**
 * Task name
 * Task Description (Optional)
@@ -54,7 +54,7 @@ Login authentication performed using Rest API.
 * **Save task:** Stores to the database all above fields except start time
 * **Start task:**  Stores to the database with start time
 
-### 2.4 User Activities
+## 2.4 User Activities
 **1. Day Activity View:**
 * Displays all the tasks with respect to date
 * Representation in the form of single horizontal bar graph
@@ -79,8 +79,8 @@ Login authentication performed using Rest API.
 2. Sort tasks based on task, task duration and projects
 
 
-## 3. Design and Implementation
-### 3.1 Core data design
+# 3. Design and Implementation
+## 3.1 Core data design
 **Entities**
 
 **1. Projects (Table Name: projects)**
@@ -135,4 +135,4 @@ Entity data handled by 4 different classes:
 
 These 4 classes provides functionality to store, retrieve, update and delete the database.
 
-## User Interface
+# User Interface
