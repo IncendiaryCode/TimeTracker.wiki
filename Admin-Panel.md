@@ -82,7 +82,7 @@ Admin can logout from system by clicking on logout.
 - 
 
 # 7. Design and Implementation
-### 7.1 Core data design
+### 7.1 Database design
 **Entities**
 
 #### Task Details (Table Name: time_details)
