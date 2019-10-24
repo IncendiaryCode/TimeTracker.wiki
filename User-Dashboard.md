@@ -9,7 +9,7 @@
 Application can be used in various companies where user works under some projects.
 
 # 2. Descriptions
-### 2.1.1 Login Authentication
+### 2.1 Login Authentication
 **Required inputs:**
 * Email address
 * Password
@@ -19,16 +19,61 @@ Login authentication performed using Rest API.
 **Future scope:** Initialize punch-in/out based on user presence on a WiFi zone (working location). Wifi MAC address should match with office Wifi MAC address (Set by admin).
 
 
-#### 2.1.2 Activity Track
-When user successfully logs in to the application, all the data related to his work and task timings fetched from the server. As soon as data dowloaded from the server store it to the local database. Compare login date with existing date in the database, if date present update the timings otherwise, start timer from 0 and store the log in time to the database.<br><br>
-User will find tasks that assigned by the admin or user can also create new task. To create new task, user should click task button. Every task details are stored in the individual cell view. User can able to start the task by clicking the cell, to edit the task swipe left and to end the task swipe right. By clicking the state button (stop/start) user can able stop and start the work timings. These timings will be stored in the database.
+### 2.2 Activity Track
+**Two conditions in initial load:**
+
+**1. Opening first time on that date:**
+* Update Punch in time
+* Start punch in timer
+* Start any task from the schedule or add new task
+* Update start time of task
+* Start task timer
 
 
-#### 2.1.3 Add New Task
-User can able to add new task by clicking task button in the activity page. In this page he should fill task name, its descriptions and also he should pick the project. By adding these information user can either start the task or save the task. If user starts the task then the timer will start from 0 with respect to the task and starting time will be stored in the database. If the user clicks to save task, then the task will be store in the database and in future he can able start it in the activity page. By clicking task cells user can also edit task details.
+**2. Date already exist**
+* Fetch previous timings of task and work time
+* Start task and punch in/out timer
+* Update database
 
-#### 2.1.4 User Activities
-User activities page contains three views to display in day, week and month wise data based on the user work and task timings. This representation based on the graphical view by applying analytics to the user work and task timings.
+
+**Database will be updated in these five situations:**
+* While opening application
+* Application moves to background
+* Application moves to foreground
+* Transition between application pages
+*  Application terminated
+
+### 2.3 Add New Task
+**Required inputs:**
+* Task name
+* Task Description (Optional)
+* Project name
+
+**Actions:**
+
+* **Save task:** Stores to the database all above fields except start time
+* **Start task:**  Stores to the database with start time
+
+### 2.4 User Activities
+**1. Day Activity View:**
+* Displays all the tasks with respect to date
+* Representation in the form of single horizontal bar graph
+* X- axis label: from 8AM to 8PM
+* X- axis value: single horizontal bar graph represents user task timings
+
+**2. Week Activities View:**
+* Displays all the tasks with respect to week
+* Representation in the form of vertical bar graph
+* X- axis label: from Monday to Sunday
+* Y- axis values: vertical bar graph represents user work timings
+* By clicking bar, page should move to the day activity view
+
+**3. Month Activities View:**
+* Displays all the tasks with respect to month
+* Representation in the form of calendar
+* Each day will contains circle view which will describe total work time on that date
+* By clicking day in the calendar, page should move to the day activity view
+
 
 ### 2.2 Design and Implementation
 #### 2.2.1 Coredata design
@@ -74,7 +119,6 @@ completion: Closure to handle the response <br>
 * Month view represents month wise total work timings.
 
 ## 3. User Interfaces
-### 3.1 Screenshots
 ![](https://github.com/IncendiaryCode/TimeTracker/blob/dev_ios/Attendance%20Manager/Assets.xcassets/Screen%20Shot%202019-10-21%20at%205.31.46%20PM.png)
 ![](https://github.com/IncendiaryCode/TimeTracker/blob/dev_ios/Attendance%20Manager/Assets.xcassets/Screen%20Shot%202019-10-21%20at%205.40.57%20PM.png)
 ![](https://github.com/IncendiaryCode/TimeTracker/blob/dev_ios/Attendance%20Manager/Assets.xcassets/Screen%20Shot%202019-10-22%20at%2012.47.57%20PM.png)
