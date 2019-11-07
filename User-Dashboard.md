@@ -82,7 +82,7 @@ Login authentication performed using Rest API.
 
 # 3. Design and Implementation
 ## 3.1 Core Data Design
-**Entities**
+### Entities
 
 **1. Projects (Table Name: Projects)**
 * project_id - Int 
