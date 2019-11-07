@@ -18,6 +18,7 @@
 - Project snapshot (total users count, total tasks, total time spent, percentage of completion)
 - Chart for project activities
 - List of projects
+- List of Sub-projects under each project.
 
 # 2. User Module
 Only admin can add a new user.
@@ -37,7 +38,7 @@ User will be notified by email after successful addition to Database.
 - Disable a user.
 
 # 3. Project Module
-Only admin has the access to add new project.
+Only admin has the access to add new project and sub-projects under each projects.
 
 ### 3.1 Adding a project (required inputs):
 * Name of the project
@@ -47,13 +48,13 @@ Only admin has the access to add new project.
 * End date
 
 # 4. Task Module
-Admin can assign new task to a particular user.
+Admin can assign new tasks to any users.
 
 ### 4.1 Adding a task (required inputs):
 * Name of the task.
 * Description (optional)
 * Project name
-* Assign to a user
+* Assign to users
 
 ### 4.2 Actions (Specific page):
 Admin can see the complete status of the task at different time intervals.
