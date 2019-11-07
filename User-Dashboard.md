@@ -1,12 +1,12 @@
 # 1. Introduction
 ## 1.1 Features
-* Stores user punch in and out time.
-* Total work time.
-* Allocate new task and track the timings.
-* Analyzed view of task and project timings.
-* User login authentication.
+* Stores user punch in and out time
+* Total work time
+* Allocate new task and track the timings
+* Analyzed view of task and project
+* User login authentication
 ## 1.2 Product Scope
-Application can be used in various companies where user works under some projects.
+Application can be used in various companies where user works under projects.
 
 # 2. Descriptions
 ## 2.1 Login Authentication
