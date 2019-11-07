@@ -22,7 +22,8 @@ Login authentication performed using Rest API.
 ## 2.2 Activity Track
 **Two conditions in initial load:**
 
-**1. Opening first time on that date:**
+**1. Opening first time on current date:**
+* Check previous working day's punch_out_time. If it is null ask user to update it.
 * Update Punch in time
 * Start punch in timer
 * Start any task from the schedule or add new task
@@ -83,45 +84,37 @@ Login authentication performed using Rest API.
 ## 3.1 Core Data Design
 **Entities**
 
-**1. Projects (Table Name: projects)**
-* projectId - Int (Auto Increment)
-* projectName - String
-* projectIconUrl - String
-* totalTime - Int
-* startDate - Date
-* endDate - Date
+**1. Projects (Table Name: Projects)**
+* project_id - Int 
+* project_name - String
+* project_icon_url - URL
+* total_time - Int
+* start_date - Date
+* project_color : STRING (hexa decimal number)
+* percentage_finished : Int
 
-**2. PunchInOutTime (Table Name: punchInOutTime)**
+**2. Punch In/Out Time (Table Name: Punch_in_out_time)**
+* punch_in_time - Date
+* punch_out_time - Date
 
-* punchId - Int (Auto Increment)
-* date - Date
-* punchInTime - Int
-* punchOut Time - Int
-* totalTime - Int
-* isUserInBreak - Bool
-* workStartTime - Int
+**3. Tasks (Table Name: Tasks)**
+* local_task_id - Int (Auto increment)
+* server_task_id - Int
+* project_id - Int (Refers to project -> projectId)
+* task_name - String
+* task_description - String
+* start_time - Date
+* end_time - Date
+* is_work_in_progress - Bool
 
-**3. Tasks (Table Name: tasks)**
-* taskId - Int (Auto Increment)
-* projectId - Int (Refers to project -> projectId)
-* taskName - String
-* taskDescription - String
-* startTime - Int
-* endTime - Int
-* startDate - Date
-* endDate - Date
-* totalTime - Int
-* isWorkInProgress - Bool
-* workStartTime - Int
-
-**4. BreakInformation (Table Name: breakInformation)**
-* breakId - Int (Auto Increment)
+**4. Tasks Time (Table Name: Tasks_time)**
+* time_id - Int (Auto Increment)
 * taskId - Int (Refers to tasks -> taskId)
 * date - Date
-* startTime - Int
-* endTime - Int
-
-All timings are stored in seconds for example, 12:00:00 AM as 0, 12:01:00 AM as 60, 08:00:00 AM as 28800, etc. 
+* startTime - Int (seconds)
+* endTime - Int (seconds)
+ 
+Tasks timings are stored in seconds for example, 12:00:00 AM as 0, 12:01:00 AM as 60, 08:00:00 AM as 28800, etc. 
 
 Integer storage makes easy to calculate work and task timing with respect to the date.
 
