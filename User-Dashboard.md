@@ -93,26 +93,31 @@ Login authentication performed using Rest API.
 * project_color : STRING (hexa decimal number)
 * percentage_finished : Int
 
-**2. Punch In/Out Time (Table Name: Punch_in_out_time)**
+**2. Modules (Table Name: Modules)**
+* module_id - Int
+* project_id - Int (Refers to Projects -> projectId)
+* name - String
+
+**3. Punch In/Out Time (Table Name: Punch_in_out_time)**
 * punch_in_time - Date
 * punch_out_time - Date
 
-**3. Tasks (Table Name: Tasks)**
+**4. Tasks (Table Name: Tasks)**
 * local_task_id - Int (Auto increment)
 * server_task_id - Int
-* project_id - Int (Refers to project -> projectId)
+* project_id - Int (Refers to Projects -> projectId)
 * task_name - String
 * task_description - String
 * start_time - Date
 * end_time - Date
 * is_work_in_progress - Bool
 
-**4. Tasks Time (Table Name: Tasks_time)**
+**5. Tasks Time (Table Name: Tasks_time)**
 * time_id - Int (Auto Increment)
-* taskId - Int (Refers to tasks -> taskId)
+* taskId - Int (Refers to Tasks -> task_id)
 * date - Date
-* startTime - Int (seconds)
-* endTime - Int (seconds)
+* start_time - Int (seconds)
+* end_time - Int (seconds)
  
 Tasks timings are stored in seconds for example, 12:00:00 AM as 0, 12:01:00 AM as 60, 08:00:00 AM as 28800, etc. 
 
@@ -135,5 +140,3 @@ These 4 classes provides functionality to store, retrieve, update and delete the
 ![](https://github.com/IncendiaryCode/TimeTracker/blob/master/sequence%20UI.jpeg)
 
 # User Interface
-![](https://github.com/IncendiaryCode/TimeTracker/blob/dev_ios/Attendance%20Manager/Assets.xcassets/Untitled.jpg)
-
