@@ -49,23 +49,40 @@ RESPONSE        :
                       "details": [
                                  {
                                   "name": "Sphere",
-                                  "start_time": "2019-11-13 05:47:08",
                                   "image_name": "",
                                   "task_name": "task5",
-                                  "id": "7",
-                                  "running_task": "1",
-                                  "t_minutes": "0"
+                                  "id": "4",
+                                  "completed": "0",
+                                  "time_details": [
+                                      {
+                                       "id": "7",
+                                       "task_date": "2019-11-14",
+                                       "start_time": "2019-11-13 16:19:14",
+                                       "end_time": "2019-11-28 11:16:47",
+                                       "task_description": null,
+                                       "total_hours": "0",
+                                       "total_minutes": "21298"
+                                      },
+                                      {
+                                       "id": "11",
+                                       "task_date": "2019-11-28",
+                                       "start_time": "2019-11-28 12:44:30",
+                                       "end_time": "2019-11-28 12:45:04",
+                                       "task_description": null,
+                                       "total_hours": "0",
+                                       "total_minutes": "1"
+                                     }]
+
                                 },
                                {
                                  "name": "Buck",
-                                 "start_time": "2019-11-13 06:52:18",
                                  "image_name": null,
                                  "task_name": "task22",
                                  "id": "8",
-                                 "running_task": "1",
-                                 "t_minutes": "0"
+                                 "completed": "1",
+                                 "time_details": []
                                }
-                              ]
+                             ]
                         }
                   b) if auth-key is incorrect
 
