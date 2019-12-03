@@ -48,9 +48,11 @@ RESPONSE        :
                      {
                       "details": [
                                  {
-                                  "name": "Sphere",
+                                  "project_name": "Sphere",
+                                  "project_id": "1",
                                   "image_name": "",
                                   "task_name": "task5",
+                                  "description" : "xx",
                                   "id": "4",
                                   "completed": "0",
                                   "time_details": [
@@ -75,9 +77,11 @@ RESPONSE        :
 
                                 },
                                {
-                                 "name": "Buck",
+                                 "project_name": "Buck",
+                                 "project_id": "1",
                                  "image_name": null,
                                  "task_name": "task22",
+                                 "description" : "xsgfdhx",
                                  "id": "8",
                                  "completed": "1",
                                  "time_details": []
