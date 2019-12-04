@@ -17,7 +17,10 @@ RESPONSE        :
                                        "id": "1",
                                        "type": "user",
                                        "email": "admin@printgreener.com",
-                                       "auth_key": "eyJ0eXAiOiJKV1QiLCJhbG"
+                                       "auth_key": "eyJ0eXAiOiJKV1QiLCJhbG",
+                                       "username":"John",
+                                       "profile_pic":""
+                                       "login_time":"2019:12:04 09:53:56"
                                         }
                       }
                       
@@ -46,6 +49,7 @@ RESPONSE        :
                   a) On Success
 
                      {
+                      "success": 1,
                       "details": [
                                  {
                                   "project_name": "Sphere",
@@ -96,4 +100,28 @@ RESPONSE        :
                        "msg": "Unauthorized Access! "
                      }
                   
+</pre>
+1) **User Project List**
+  <pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/task/projects
+
+  METHOD 	: 	POST
+
+REQUEST DATA 	: 	{  
+ 			   "userid":"3"
+ 			}
+
+RESPONSE        : 
+                  a) On success
+                      {
+                       "success": 1,
+                       "details": [
+                                   {
+                                   "project_name": "Sphere",
+                                   "id": "1",
+                                   "color_code": "",
+                                   "image_name": ""
+                        }
+                     ]
+                    }
 </pre>
