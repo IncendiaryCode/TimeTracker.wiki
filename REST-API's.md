@@ -101,7 +101,7 @@ RESPONSE        :
                      }
                   
 </pre>
-1) **User Project List**
+3) **User Project List**
   <pre>
   SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/task/projects
 
