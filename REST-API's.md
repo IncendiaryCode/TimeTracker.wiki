@@ -40,6 +40,7 @@ RESPONSE        :
 
 REQUEST DATA	:  {
  			      "id": 1
+                              "page_no": 1 
                    }
 HEADERS : {
                "Authorization-Key" : //auth_key from login API
