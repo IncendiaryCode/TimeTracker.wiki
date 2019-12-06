@@ -65,14 +65,14 @@ Admin can see the complete status of the task at different time intervals.
 Admin can change profile picture and his details in this section.
 - Upload profile picture (Dependency: TODO...)
 
-### 5.1 Change Password:
+### 5.2 Change Password:
 Admin can change the password from this section.
 **Required fields:**
 * old password
 * new password
 * confirm password
 
-### 5.2 Logout
+### 5.3 Logout
 Admin can logout from system by clicking on logout.
 
 # 6. Email templates:
