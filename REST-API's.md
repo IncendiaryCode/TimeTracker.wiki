@@ -123,10 +123,26 @@ RESPONSE        :
                                    "project_name": "Sphere",
                                    "id": "1",
                                    "color_code": "",
-                                   "image_name": ""
-                        }
-                     ]
-                    }
+                                   "image_name": "",
+                                   "modules": [
+                                            {
+                                             "id": "2",
+                                             "name": "zsgsdfgh"
+                                            },
+                                            {
+                                             "id": "3",
+                                             "name": "aaaaa"
+                                           }
+                                       ]
+                                    }
+                                ],
+                       "default_module": [
+                                 {
+                                   "id": "1",
+                                   "name": "General"
+                                }
+                        ]
+                       }
 </pre>
 4) **Create Task**
 <pre>
