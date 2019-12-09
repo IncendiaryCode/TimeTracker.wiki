@@ -111,7 +111,9 @@ RESPONSE        :
 REQUEST DATA 	: 	{  
  			   "userid":"3"
  			}
-
+HEADERS : {
+               "Authorization-Key" : //auth_key from login API
+           }
 RESPONSE        : 
                   a) On success
                       {
@@ -126,3 +128,47 @@ RESPONSE        :
                      ]
                     }
 </pre>
+4) **Create Task**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/task/create
+
+  METHOD 	: 	POST
+
+REQUEST DATA	:  {
+ 			      "userid": 1,
+                              "task_name": "DB design",
+                              "task_desc": "Design users table",
+                              "project_id": 1,
+                              "project_module":2, //module id
+                              "time_range":[{"date":"2019-12-08","start":"2019-12-08 08:59 ","end":"2019-12-08 10:49","task_description":"xxxx"},{"date":"2019-12-09","start":"2019-12-09 08:59 ","end":"2019-12-09 10:49","task_description":"abcd"}]
+                   }
+HEADERS : {
+               "Authorization-Key" : //auth_key from login API
+           }
+
+RESPONSE        : 
+                  a) On Success
+
+                     {
+                      "success": 1,
+                     "task_id": 61,
+                     "msg": "Task Added Successfully!"
+                     }
+                  b) If Parameters are missing
+                     {
+                      "success": 0,
+                      "msg": "Parameters error!"
+                     }
+                  c) If due to any errors ,task is not added
+                     {
+                      "success": 0,
+                      "msg": "Failed to add task!"
+                     }
+                  d) if auth-key is incorrect
+
+                     {
+                       "success":0,
+                       "status": 401,
+                       "msg": "Unauthorized Access! "
+                     }
+                  
