@@ -256,7 +256,7 @@ REQUEST DATA FOR START TASK:  {
                               "task_id": "1"
                             }
 
-REQUEST DATA FOR START LOGIN:  {
+REQUEST DATA to LOG out for the day:  {
  			      "userid": 1,
                               "type":"login"
                              }
