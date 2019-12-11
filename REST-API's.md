@@ -243,6 +243,7 @@ RESPONSE        :
                        "status": 401,
                        "msg": "Unauthorized Access! "
                      }
+</pre>
 6) **Stop Timer**
 <pre>
   SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/task/stop_timer
