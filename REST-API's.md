@@ -288,4 +288,45 @@ RESPONSE        :
                        "status": 401,
                        "msg": "Unauthorized Access! "
                      }
-                      
+ </pre>
+7) **Login Details List**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/login/details
+
+  METHOD 	: 	POST
+
+REQUEST DATA:              {
+ 			      "userid": "1",
+                              "page_no": "1"
+                            } 
+HEADERS : {
+               "Authorization-Key" : //auth_key from login API
+           }
+RESPONSE :     a) ON SUCCESS
+                 {
+                   "success": 1,
+                   "details": [
+                    {
+                       "task_date": "2019-12-11",
+                       "start_time": "2019-12-11 06:14:55",
+                       "end_time": "2019-12-11 11:07:48"
+                    },
+                    {
+                        "task_date": "2019-12-10",
+                        "start_time": "2019-12-10 04:53:52",
+                        "end_time": "2019-12-10 18:53:52"
+                    }
+                  ]  
+
+                b) if auth-key is incorrect
+
+                     {
+                       "success":0,
+                       "status": 401,
+                       "msg": "Unauthorized Access! "
+                     } 
+                 c) Userid parameter not sent
+                    {
+                      "success": 0,
+                      "msg": "Userid is required!"
+                    }               
