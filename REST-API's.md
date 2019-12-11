@@ -197,4 +197,94 @@ RESPONSE        :
                        "status": 401,
                        "msg": "Unauthorized Access! "
                      }
-                  
+      
+</pre>
+5) **Start Timer**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/task/start_timer
+
+  METHOD 	: 	POST
+
+REQUEST DATA FOR START TASK:  {
+ 			      "userid": "1",
+                              "type": "task",
+                              "task_id": "1"
+                            }
+
+REQUEST DATA FOR START LOGIN:  {
+ 			      "userid": 1,
+                              "type":"login"
+                             }
+HEADERS : {
+               "Authorization-Key" : //auth_key from login API
+           }
+
+RESPONSE        : 
+                  a) On Success
+
+                     {
+                      "success": 1,
+                     "msg": "Timer started Successfully."
+                     }
+                  b) If Parameters are missing or incorrect
+                     {
+                      "success": 0,
+                      "msg": "Parameters error!"
+                     }
+                  c) If due to any errors ,timer is not added
+                     {
+                      "success": 0,
+                      "msg": "Something went wrong."
+                     }
+                  d) if auth-key is incorrect
+
+                     {
+                       "success":0,
+                       "status": 401,
+                       "msg": "Unauthorized Access! "
+                     }
+6) **Stop Timer**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/task/stop_timer
+
+  METHOD 	: 	POST
+
+REQUEST DATA FOR START TASK:  {
+ 			      "userid": "1",
+                              "type": "task",
+                              "task_id": "1"
+                            }
+
+REQUEST DATA FOR START LOGIN:  {
+ 			      "userid": 1,
+                              "type":"login"
+                             }
+HEADERS : {
+               "Authorization-Key" : //auth_key from login API
+           }
+
+RESPONSE        : 
+                  a) On Success
+
+                     {
+                      "success": 1,
+                     "msg": "Timer stopped Successfully."
+                     }
+                  b) If Parameters are missing or incorrect
+                     {
+                      "success": 0,
+                      "msg": "Parameters error!"
+                     }
+                  c) If due to any errors ,timer is not added
+                     {
+                      "success": 0,
+                      "msg": "Something went wrong."
+                     }
+                  d) if auth-key is incorrect
+
+                     {
+                       "success":0,
+                       "status": 401,
+                       "msg": "Unauthorized Access! "
+                     }
+                      
