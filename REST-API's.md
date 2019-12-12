@@ -166,7 +166,8 @@ REQUEST DATA FOR EDIT:  {
                               "task_desc": "Design users table",
                               "project_id": 1,
                               "project_module":2, //module id
-                              "time_range":[{"table_id":"12","date":"2019-12-08","start":"2019-12-08 08:59 ","end":"2019-12-08 10:49","task_description":"xxxx"},{"date":"2019-12-09","start":"2019-12-09 08:59 ","end":"2019-12-09 10:49","task_description":"abcd"}]
+                              "time_range":[{"table_id":"12","date":"2019-12-08","start":"2019-12-08 08:59 ","end":"2019-12-08 10:49","task_description":"xxxx"},{"date":"2019-12-09","start":"2019-12-09 08:59 ","end":"2019-12-09 10:49","task_description":"abcd"}],
+                              "deleted_time_range":[20,21]
                    }
 HEADERS : {
                "Authorization-Key" : //auth_key from login API
