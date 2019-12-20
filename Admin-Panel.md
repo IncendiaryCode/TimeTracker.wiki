@@ -3,19 +3,19 @@
 # 1. Analytics
 - Admin can view total number of users and their activities.
 - Admin can view total number of projects and their progress.
-
+- Admin can view total number of tasks and their progress.
 ### 1.1 User
-- User snapshot (Total Projects, Active Task, User Efficiency)
-- Chart for user activities (tasks vs time)
-- List of users (Completed, Project Filters)
+- User snapshot (User name, assigned projects,time spent by the user)
+- Chart for user activities (users vs time)
+- Delete action to remove user.
 
 ### 1.2 Task
-- Task snapshot (TODO...)
-- Chart for task
-- List of Tasks
+- Task snapshot (Task name, Description, Start date, End date, Time spent on the task)
+- Chart for task(task count v/s day)
+- Delete action to delete task.
 
 ### 1.3 Project
-- Project snapshot (total users count, total tasks, total time spent, percentage of completion)
+- Project snapshot (Project name, Total users, List of users Users, Total time spent)
 - Chart for project activities
 - List of projects
 - List of Sub-projects under each project.
@@ -42,6 +42,8 @@ Only admin has the access to add new project and sub-projects under each project
 
 ### 3.1 Adding a project (required inputs):
 * Name of the project
+* Module of the project
+* Select User option to assign multiple users to the project
 * Logo of the project
 * Color of the project
 * Start date
@@ -51,10 +53,11 @@ Only admin has the access to add new project and sub-projects under each project
 Admin can assign new tasks to any users.
 
 ### 4.1 Adding a task (required inputs):
-* Name of the task.
+* Name of the task
 * Description (optional)
-* Project name
-* Assign to users
+* Select Project to choose project
+* Select User option to assign task to multiple users
+* Choose Project module
 
 ### 4.2 Actions (Specific page):
 Admin can see the complete status of the task at different time intervals.
@@ -86,16 +89,22 @@ Admin can logout from system by clicking on logout.
 ### 7.1 Database design
 **Entities**
 
-#### Task Details (Table Name: time_details)
+#### Login Details (Table Name: login_deails)
 * id - Integer (Auto Increment)
-* ref_id - Integer (refers to users -> id)
-* type - Enum('login', 'task')
-* project_id - Integer (refers to project -> id)
-* task_name - Varchar
-* description - Varchar
-* t_date - Date
-* start_time - Time
-* end_time - Time
+* user_id - Integer (refers to users -> id)
+* task_date - Date
+* start_time - TimeStamp
+* end_time - TimeStamp
+* created_on - DateTime
+* modified_on - DateTime
+
+#### Task Time Details (Table Name: time_details)
+* id - Integer (Auto Increment)
+* user_id - Integer (refers to users -> id)
+* task_id - Integer (refers to task -> id)
+* task_date - Date
+* start_time - TimeStamp
+* end_time - TimeStamp
 * created_on - Datetime
 * modified_on - Datetime 
 
@@ -110,29 +119,48 @@ Admin can logout from system by clicking on logout.
 * id - Integer (Auto Increment)
 * name - Varchar
 * meta_data - Varchar
+* color_code - Varchar
+* image_name - Varchar
 * created_on - Datetime
 * modified_on - Datetime
 
-#### Login Details (Table name: login)
+#### Project Module (Table name: project_module)
 * id - Integer (Auto Increment)
-* email - Varchar
-* password - Varchar
-* reset_token - Varchar
-* type - Enum('user', 'admin')
-* ref_id - Integer
-* created_on - Datetime
-* modified_on - Datetime
-* logout_time - Time
+* project_id - Integer(refers to project -> id)
+* name - Varchar
+* meta_data - Varchar
+* created_on - DateTime
+* modified_on - DateTime
 
-#### User Details (Table name: user)
+#### Task Details (Table name: task)
+* id - Integer (Auto Increment)
+* task_name - Varchar
+* description - Varchar
+* complete_task - Enum('1', '0')
+* project_id - Integer(refers to project -> id)
+* module_id - Integer(rfers to project_module -> id)
+* created_on - DateTime
+* modified_on - DateTime
+
+#### Task Assigning (Table name: task_assignee)
+* id - Integer (Auto Increment)
+* task_id - Integer(refers to task -> id)
+* user_id - Integer(refers to users -> id)
+* created_on - DateTime
+* modified_on - DateTime
+
+#### User Details (Table name: users)
 * id - Integer (Auto Increment)
 * name - Varchar
 * email - Varchar
-* phone - Bigint
+* password - Varchar
+* reset_token - Varchar
+* phone - Integer
 * type - Enum('user', 'admin')
 * created_on - Datetime
 * modified_on - Datetime
-* profile - varchar
+* profile - Varchar
+
 
 # 8. Dataflow diagram
 ![Admin dataflow](https://github.com/IncendiaryCode/TimeTracker/blob/master/dataflow%20admin.jpeg)
