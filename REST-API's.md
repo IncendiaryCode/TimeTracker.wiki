@@ -331,6 +331,7 @@ RESPONSE :     a) ON SUCCESS
                       "success": 0,
                       "msg": "Userid is required!"
                     }
+ </pre>
 8) **Change Password**
 <pre>
   SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/user/changepassword
