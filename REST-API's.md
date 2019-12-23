@@ -330,4 +330,41 @@ RESPONSE :     a) ON SUCCESS
                     {
                       "success": 0,
                       "msg": "Userid is required!"
-                    }               
+                    }
+8) **Change Password**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/user/changepassword
+
+  METHOD 	: 	POST
+
+REQUEST DATA:              {
+ 			      "userid": "1",
+                              "old_password": "xxxx",
+                              "new_password": "abcd",
+                            } 
+HEADERS : {
+               "Authorization-Key" : //auth_key from login API
+           }
+RESPONSE :     a) ON SUCCESS
+                 {
+                   "success": 1,
+                   "msg": "Password updated successfully!"
+                 } 
+
+                b) if auth-key is incorrect
+
+                     {
+                       "success":0,
+                       "status": 401,
+                       "msg": "Unauthorized Access! "
+                     } 
+                 c) Parameters not sent properly
+                   {
+                     "success": 0,
+                    "msg": "Fields are invalid!"
+                   }
+                 d) If old password is incorrect
+                  {
+                    "success": 0,
+                    "msg": "Invalid Old Password!"
+                  }                 
