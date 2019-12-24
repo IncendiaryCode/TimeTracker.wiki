@@ -382,7 +382,7 @@ REQUEST DATA:              {
 
 RESPONSE :     a) ON SUCCESS
                  {
-                  "success": 0,
+                  "success": 1,
                   "msg": "OTP sent"
                 }
 
@@ -397,4 +397,31 @@ RESPONSE :     a) ON SUCCESS
                       "msg": "Invalid Email!"
                    }
 </pre>
-         
+10) **Validate OTP**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/user/validate_otp      
+
+  METHOD 	: 	POST
+
+REQUEST DATA:              {
+ 			      "email": "test@printgreener.com",
+                              "otp" : "12234"
+                            } 
+
+RESPONSE :     a) ON SUCCESS
+                 {
+                  "success": 1,
+                  "msg": "Valid OTP"
+                }
+
+                b) If otp is incorrect
+                     {
+                      "success": 0,
+                      "msg": "Invalid OTP"
+                     }
+                 c) If fields are not sent properly
+                   {
+                      "success": 0,
+                      "msg": "Fields are invalid!"
+                   }
+</pre>   
