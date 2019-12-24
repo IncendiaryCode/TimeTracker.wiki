@@ -368,4 +368,33 @@ RESPONSE :     a) ON SUCCESS
                   {
                     "success": 0,
                     "msg": "Invalid Old Password!"
-                  }                 
+                  } 
+</pre>
+9) **Send OTP**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/user/send_otp       
+
+  METHOD 	: 	POST
+
+REQUEST DATA:              {
+ 			      "email": "test@printgreener.com"
+                            } 
+
+RESPONSE :     a) ON SUCCESS
+                 {
+                  "success": 0,
+                  "msg": "OTP sent"
+                }
+
+                b) If email sending fails
+                     {
+                      "success": 0,
+                      "msg": "OTP not sent"
+                     }
+                 c) If email id doesn't exist
+                   {
+                      "success": 0,
+                      "msg": "Invalid Email!"
+                   }
+</pre>
+         
