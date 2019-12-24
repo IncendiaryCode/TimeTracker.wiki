@@ -425,7 +425,7 @@ RESPONSE :     a) ON SUCCESS
                       "msg": "Fields are invalid!"
                    }
 </pre>
-11) ** Reset Password**
+11) **Reset Password**
 <pre>
   SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/user/resetpassword
 
