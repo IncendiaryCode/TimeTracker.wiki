@@ -424,4 +424,32 @@ RESPONSE :     a) ON SUCCESS
                       "success": 0,
                       "msg": "Fields are invalid!"
                    }
-</pre>   
+</pre>
+11) ** Reset Password**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/user/resetpassword
+
+  METHOD 	: 	POST
+
+REQUEST DATA:              {
+ 			      "email": "test@printgreener.com",
+                              "new_password" : "12234"
+                            } 
+
+RESPONSE :     a) ON SUCCESS
+                 {
+                  "success": 1,
+                  "msg": "Password updated successfully!"
+                }
+
+                b) ON error
+                     {
+                      "success": 0,
+                      "msg": "Password update failed!"
+                     }
+                 c) If fields are not sent properly
+                   {
+                      "success": 0,
+                      "msg": "Fields are invalid!"
+                   }
+</pre>     
