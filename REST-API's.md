@@ -452,4 +452,43 @@ RESPONSE :     a) ON SUCCESS
                       "success": 0,
                       "msg": "Fields are invalid!"
                    }
-</pre>     
+</pre>
+12) **Update Time for Task and login**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/user/update_time
+
+  METHOD 	: 	POST
+
+REQUEST DATA for login end:              
+                           {
+ 			      "userid": "3",
+                              "type" : "login",
+                              "date" : "2019-12-30",
+                              "time" : "6.30 PM",
+                            }
+Request for task update time:
+                           {
+ 			      "userid": "3",
+                              "task_id":"57",
+                              "type" : "task",
+                              "date" : "2019-12-30",
+                              "time" : "6.30 PM",
+                            }
+RESPONSE : 
+                 a) ON success
+                     {
+                      "success": 1,
+                      "msg": "Timer stopped Successfully."
+                    }
+                b) On Failure
+                   {
+                      "success": 1,
+                      "msg": "Timer stopped Successfully."
+                   }
+                c) On params error
+                   {
+                     "success": 0,
+                     "msg": "Parameters error!"
+                   }
+
+</pre>
