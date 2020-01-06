@@ -455,7 +455,7 @@ RESPONSE :     a) ON SUCCESS
 </pre>
 12) **Update Time for Task and login**
 <pre>
-  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/user/update_time
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/task/update_time
 
   METHOD 	: 	POST
 
