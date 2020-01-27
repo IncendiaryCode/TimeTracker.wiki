@@ -3,7 +3,7 @@ Welcome to the TimeTracker wiki!
 ***
 <p align="center">
   <img src="https://github.com/IncendiaryCode/TimeTracker/blob/dev_ios/Attendance%20Manager/Assets.xcassets/ProjectLogo2.imageset/time_tracker_logo3.png">
-<br>A tool for track developers work and task time.
+<br>A tool to track developers work and task time.
 </p>
 
 ***
