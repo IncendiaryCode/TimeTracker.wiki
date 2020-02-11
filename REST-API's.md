@@ -523,3 +523,36 @@ RESPONSE :
                      "msg": "Fields are invalid!"
                    }
 </pre>
+14) **Fetch User Profile**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/task/fetch_profile
+
+  METHOD 	: 	POST
+
+REQUEST DATA:              
+                           {
+ 			      "userid": "3"
+                            }
+RESPONSE : 
+                 a) ON success
+                     {
+                      "success": 1,
+                      "details": {
+                            "name": "John",
+                            "phone": "9595959595",
+                            "profile": "5e424b35c3347.png",
+                            "profile_pic": "http://www.brightlightventures.com/timetracker/dev/assets/user/images/user_profiles/5e424b35c3347.png"
+    }
+}
+                b) On Failure
+                   {
+                    "success": 0,
+                    "msg": "Failed to fetch!"
+                   }
+                c) On params error
+                   {
+                    "success": 0,
+                    "msg": "Fields are invalid!"
+                   }
+
+</pre>
