@@ -542,8 +542,8 @@ RESPONSE :
                             "phone": "9595959595",
                             "profile": "5e424b35c3347.png",
                             "profile_pic": "http://www.brightlightventures.com/timetracker/dev/assets/user/images/user_profiles/5e424b35c3347.png"
-    }
-}
+                             }
+                   }
                 b) On Failure
                    {
                     "success": 0,
