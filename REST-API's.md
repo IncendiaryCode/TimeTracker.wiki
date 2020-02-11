@@ -525,7 +525,7 @@ RESPONSE :
 </pre>
 14) **Fetch User Profile**
 <pre>
-  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/task/fetch_profile
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/index.php/api/user/fetch_profile
 
   METHOD 	: 	POST
 
