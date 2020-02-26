@@ -624,3 +624,58 @@ RESPONSE :
                    }
 
 </pre>
+15) **Fetch Activities**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/dev/index.php/api/task/activity
+
+  METHOD 	: 	POST
+
+REQUEST DATA for daily:              
+                           {
+ 			      "userid": "3",
+                              "chart_type":"daily_chart",
+                              "date":"2020-02-26"
+                            }
+RESPONSE DATA for daily : 
+                 a) ON success
+                     {
+                     "success": 1,
+                     "data": {
+                        "0": "daily_chart",
+                        "status": true,
+                        "data": [
+                         [
+                             "135",
+                             "136"
+                         ],
+                         [
+                         {
+                              "start_time": "2020-02-26 05:00:00",
+                              "end_time": "2020-02-26 07:00:00",
+                              "total_minutes": "120"
+                        },
+                        {
+                              "start_time": "2020-02-26 11:30:00",
+                              "end_time": "2020-02-26 13:00:00",
+                              "total_minutes": "90"
+                        }
+                       ],
+                       [
+                        "Task 1",
+                        "Task 2"
+                      ],
+                      [
+                         "#0766F4",
+                         "#0766F4"
+                     ]
+                    ],
+                    "total_minutes": 210
+                 }
+               }
+                b) On params error
+                   {
+                     "success": 0,
+                     "msg": "Parameters error!"
+                   }
+
+</pre>
