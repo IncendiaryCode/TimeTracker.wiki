@@ -556,7 +556,7 @@ RESPONSE :
                    }
 
 </pre>
-14) **Fetch User Profile**
+15) **Fetch Task Detail**
 <pre>
   SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/dev/index.php/api/task/task_detail
 
