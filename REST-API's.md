@@ -556,3 +556,71 @@ RESPONSE :
                    }
 
 </pre>
+14) **Fetch User Profile**
+<pre>
+  SERVER_URI 	: 	http://www.brightlightventures.com/timetracker/dev/index.php/api/task/task_detail
+
+  METHOD 	: 	POST
+
+REQUEST DATA:              
+                           {
+ 			      "userid": "3",
+                              "task_id":"60"
+                            }
+RESPONSE : 
+                 a) ON success
+                     {
+                      "success": 1,
+                      "task": {
+                              "task_data": {
+                                           "task_name": "test from api-3",
+                                           "project_name": "Sphere",
+                                           "project_id": "1",
+                                           "description": "third test from api updated",
+                                           "task_id": "61",
+                                           "module_name": "General",
+                                           "module_id": "1"
+                                           },
+                             "timeline_data": [
+                                           {
+                                            "table_id": "60",
+                                            "task_date": "2020-01-20",
+                                            "start_time": "2020-01-20 14:29:00",
+                                            "end_time": "2020-01-20 16:19:00",
+                                            "task_description": "new"
+                                          },
+                                          {
+                                            "table_id": "21",
+                                            "task_date": "2019-12-11",
+                                            "start_time": "2019-12-11 14:29:00",
+                                            "end_time": "2019-12-11 16:19:00",
+                                            "task_description": "abcd"
+                                           }
+                                       ],
+                              "project_module_list": [
+                              {
+                                "id": "1",
+                                "project_id": "0",
+                                "name": "General",
+                                "meta_data": "Default for any task if not select any module.",
+                                "created_on": "2019-11-07 16:43:11",
+                                "modified_on": null
+                             },
+                             {
+                               "id": "2",
+                               "project_id": "1",
+                               "name": "zsgsdfgh",
+                               "meta_data": "dshgsgdh",
+                               "created_on": "2019-12-09 00:00:00",
+                               "modified_on": "2019-12-09 00:00:00"
+                             }
+                         ]
+                     }
+                 }
+                b) On params error
+                   {
+                     "success": 0,
+                     "msg": "Parameters error!"
+                   }
+
+</pre>
