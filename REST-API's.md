@@ -633,49 +633,134 @@ RESPONSE :
 REQUEST DATA for daily:              
                            {
  			      "userid": "3",
-                              "chart_type":"daily_chart",
+                              "chart_type":"daily",
                               "date":"2020-02-26"
                             }
 RESPONSE DATA for daily : 
                  a) ON success
                      {
-                     "success": 1,
-                     "data": {
-                        "0": "daily_chart",
-                        "status": true,
-                        "data": [
-                         [
-                             "135",
-                             "136"
-                         ],
-                         [
-                         {
-                              "start_time": "2020-02-26 05:00:00",
-                              "end_time": "2020-02-26 07:00:00",
-                              "total_minutes": "120"
-                        },
-                        {
-                              "start_time": "2020-02-26 11:30:00",
-                              "end_time": "2020-02-26 13:00:00",
-                              "total_minutes": "90"
-                        }
-                       ],
-                       [
-                        "Task 1",
-                        "Task 2"
-                      ],
-                      [
-                         "#0766F4",
-                         "#0766F4"
-                     ]
-                    ],
-                    "total_minutes": 210
-                 }
-               }
-                b) On params error
+                       "success": 1,
+                       "data": [
+                      {
+                        "task_id": "70",
+                         "task_name": "test from api-3 on 14th jan123",
+                         "color_code": "",
+                         "start_time": "2020-02-26 05:00:00",
+                         "end_time": "2020-02-26 07:00:00",
+                         "total_minutes": "120"
+                       },
+                       {
+                         "task_id": "69",
+                         "task_name": "test from api-3 on 14th jan",
+                         "color_code": "",
+                         "start_time": "2020-02-26 11:30:00",
+                         "end_time": "2020-02-26 13:00:00",
+                         "total_minutes": "90"
+                      }
+                   ]}
+                
+REQUEST DATA for weekly:  {
+ 			      "userid": "3",
+                              "chart_type":"weekly",
+                              "date":"2020-02-26~2020-03-04"
+                            }
+RESPONSE DATA for weekly:   {
+                             "success": 1,
+                             "data": [
+                             {
+                               "task_id": "69",
+                               "task_name": "test from api-3 on 14th jan",
+                               "color_code": "",
+                               "start_time": "2020-02-26 11:30:00",
+                               "end_time": "2020-02-26 13:00:00",
+                               "total_minutes": null,
+                               "format_hours": [
+                               {
+                                  "hours": "01.30",
+                                  "date": "2020-02-26"
+                               },
+                               {
+                                 "hours": "00.00",
+                                "date": "2020-02-27"
+                              },
+                              {
+                               "hours": "00.00",
+                               "date": "2020-02-28"
+                             },
+                             {
+                                "hours": "00.00",
+                                "date": "2020-02-29"
+                             }
+                          ]
+                       },
+                       {
+                            "task_id": "70",
+                            "task_name": "test from api-3 on 14th jan123",
+                            "color_code": "",
+                            "start_time": "2020-02-26 05:00:00",
+                            "end_time": "2020-02-26 07:00:00",
+                            "total_minutes": null,
+                            "format_hours": [
+                            {
+                              "hours": "02.00",
+                              "date": "2020-02-26"
+                            },
+                            {
+                               "hours": "00.00",
+                               "date": "2020-02-27"
+                           },
+                           {
+                               "hours": "00.00",
+                               "date": "2020-02-28"
+                           },
+                           {
+                               "hours": "00.00",
+                               "date": "2020-02-29"
+                          }
+                       ]
+                       }
+                       ]}
+
+REQUEST DATA for monthly:  {
+ 			      "userid": "3",
+                              "chart_type":"monthly",
+                              "date":"02 2020" //for feb 2020
+                            }
+RESPONSE DATA for monthly: {
+                             "success": 1,
+                             "data": [
+                             {
+                               "task_id": "69",
+                               "task_name": "test from api-3 on 14th jan",
+                               "color_code": "",
+                               "task_date": "2020-02-19",
+                               "hours": "00.49"
+                            },
+                           {
+                              "task_id": "69",
+                              "task_name": "test from api-3 on 14th jan",
+                              "color_code": "",
+                              "task_date": "2020-02-25",
+                              "hours": "00.10"
+                           },
+                           {
+                              "task_id": "70",
+                              "task_name": "test from api-3 on 14th jan123",
+                              "color_code": "",
+                              "task_date": "2020-02-26",
+                              "hours": "03.30"
+                           }
+                          ]
+                       }
+              b) On params error
                    {
                      "success": 0,
                      "msg": "Parameters error!"
                    }
-
+              c) No data
+                    {
+                      "success": 1,
+                      "data": null,
+                      "msg": "No activity in this date."
+                    }
 </pre>
